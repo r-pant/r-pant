@@ -41,6 +41,8 @@ A platform of developer agents that share the same context: 250+ knowledge asset
 
 ## Building in the open
 
+**[Knowledge search with an evaluation gate](https://github.com/r-pant/knowledge-search-evals)** searches documents, tickets and code history at once, answers with sources, and blocks changes that make search worse. It is an independent project, built from scratch on public or synthetic data.
+
 **[Sales Intelligence Engine](https://github.com/r-pant/Sales_intelligence_engine)** asks whether a discount is a real deal or a temporary markdown. The first piece is a small command-line deal scorer, run on synthetic data. It is an early work in progress.
 
 ## How I work
